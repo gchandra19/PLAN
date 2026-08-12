@@ -90,3 +90,6 @@ iostat -xz 1 5
 # Drill 3: Inspect the system memory page cache allocations
 free -h
 ```
+### How to test your preparedness:
+Before moving to the Week 4 System Design sprint, verify you can clearly explain the following failure state out loud to an interviewer:
+> *"A high-throughput LLM server shows high user-space latency. CPU is at 20%, memory has 30GB free, and disk I/O is idle. However, `vmstat` shows a massive number of `cs` (Context Switches) and `ksoftirqd/X` processes are pinning specific CPU cores to 100%. Walk me through the kernel mechanics causing this problem and how you would fix it."*
